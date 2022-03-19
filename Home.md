@@ -1,4 +1,4 @@
-# Welcome to the gdm-settings wiki!
+Welcome to the gdm-settings wiki!
 
 # Documentation
 
