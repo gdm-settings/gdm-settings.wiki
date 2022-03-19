@@ -4,4 +4,4 @@
 
 ### Documentation
 
-- [Translation Manual](/docs/translate.md)
+- [Translation Manual](https://github.com/realmazharhussain/gdm-settings/blob/main/docs/translate.md)
