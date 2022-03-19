@@ -1,5 +1,5 @@
 # Welcome to the gdm-settings wiki!
 
-## Documentation
+# Documentation
 
 - [Translation Manual](https://github.com/realmazharhussain/gdm-settings/blob/main/docs/translate.md)
