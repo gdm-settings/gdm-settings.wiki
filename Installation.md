@@ -33,7 +33,7 @@ pamac install gdm-settings-git
 
 ## Manual Installation
 
-First of all, make sure all build-time and run-time dependencies are installed
+First of all, make sure all build-time and run-time [dependencies](https://github.com/realmazharhussain/gdm-settings/wiki/Dependencies) are installed
 
 ### Method 1
 
