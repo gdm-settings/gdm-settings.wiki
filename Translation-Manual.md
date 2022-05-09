@@ -1,5 +1,3 @@
-# Translation Manual
-
 In this document, are the instructions for translating 'Login Manager Settings' app
 
 ## Prerequisites
