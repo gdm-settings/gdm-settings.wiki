@@ -1,3 +1,5 @@
+## Login Manager Settings Wiki
+
 Welcome to the **Login Manager Settings** wiki!
 
 ### Install/Uninstall
