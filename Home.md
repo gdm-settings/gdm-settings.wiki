@@ -1,6 +1,4 @@
-## Login Manager Settings Wiki
-
-Welcome to the **Login Manager Settings** wiki!
+## Welcome to the **Login Manager Settings** wiki!
 
 ### Install/Uninstall
 - [Installation Instructions](https://github.com/realmazharhussain/gdm-settings/wiki/Installation)
