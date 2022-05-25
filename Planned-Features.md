@@ -1,3 +1,4 @@
-- Add Blur/Brightness effects to GDM background image
+- Ask the user to Log out and Log in again when required
 - Notify about files in `/etc/dconf/db/gdm.d` that override settings applied by the application
+- Add Blur/Brightness effects to GDM background image
 - Add a Command-line Interface
