@@ -11,5 +11,5 @@
 
 ### Get Involved
 - [Report Bugs](https://github.com/realmazharhussain/gdm-settings/issues/new?assignees=&labels=bug&template=bug_report.yml)
-- [Translate](https://github.com/realmazharhussain/gdm-settings/wiki/Translations)
+- [Translate](https://github.com/realmazharhussain/gdm-settings/wiki/Translation-Manual)
 - [Donate](https://www.patreon.com/mazharhussain)
