@@ -21,5 +21,5 @@ depending on if you installed `gdm-settings` package or `gdm-settigns-git` packa
 1. Open the folder that you extracted/cloned during installation in the terminal
 2. Run the command
    ```bash
-   ninja -C build uninstall
+   sudo ninja -C build uninstall
    ```
