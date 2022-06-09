@@ -11,25 +11,23 @@ This application is available on [FlatHub](https://flathub.org). Just search for
 
 ## On Arch/Manjaro
 
-This app is available in the AUR as [gdm-settings](https://aur.archlinux.org/packages/gdm-settings) and [gdm-settings-git](https://aur.archlinux.org/packages/gdm-settings-git) (recommended). You can install it using your favorite AUR helper. For example,
+This app is available in the AUR as [gdm-settings](https://aur.archlinux.org/packages/gdm-settings) and [gdm-settings-git](https://aur.archlinux.org/packages/gdm-settings-git). You can install it using your favorite AUR helper. For example,
 
 ````bash
-yay -S gdm-settings-git
+yay -S gdm-settings
 ````
 
 or
 
 ```bash
-paru -S gdm-settings-git
+paru -S gdm-settings
 ```
 
 or
 
 ```bash
-pamac install gdm-settings-git
+pamac install gdm-settings
 ```
-
-**Note:**  I recommend installing `gdm-settings-git` instead of regular `gdm-settings` package because in this stage of development, `gdm-settings-git`, having new fixes included, may have fewer issues (relatively).
 
 ## Manual Installation
 
@@ -41,6 +39,7 @@ First of all, make sure all build-time and run-time [dependencies](https://githu
 1. Go to the folder where you extracted that file
 1. Open your terminal application in that folder
 1. Type `meson build` and press Enter
+1. Type `meson compile -C build` and press Enter
 1. Type `meson install -C build` and press Enter
 1. Type your password and press Enter
 
@@ -52,5 +51,6 @@ First, make sure git is installed on your system then run the following commands
 git clone --depth=1 https://github.com/realmazharhussain/gdm-settings
 cd gdm-settings
 meson build
+meson compile -C build
 meson install -C build
 ```
