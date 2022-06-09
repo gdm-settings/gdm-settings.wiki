@@ -16,7 +16,7 @@ You need the following things before starting to translate
 
 ## How to translate?
 
-### Create a new translation
+### Creating a new translation
 
 1. Open main folder of source code inside a terminal
 
@@ -54,7 +54,7 @@ You need the following things before starting to translate
 
 Now, you have successfully created translation for a new language.
 
-### Update existing translation
+### Updating an existing translation
 
 1. Open main folder of source code inside a terminal
 
@@ -90,7 +90,7 @@ Now, you have successfully created translation for a new language.
 
 10. Press 'Ctrl+S' or click on 'Save' button to save your translations
    
-### Submit your translation
+### Submitting your translation
 
 Create a pull request
 
