@@ -1,4 +1,4 @@
-- Import user/session settings
+- Import user/session settings (currently not working on Flatpak)
 - Change Background/Wallpaper (Image/Color)
 - Apply themes
   - Shell
