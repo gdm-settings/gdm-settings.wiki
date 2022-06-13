@@ -20,37 +20,35 @@ You need the following things before starting to translate
 
 1. Open main folder of source code inside a terminal
 
-2. Add your language code (on its own line) to `LINGUAS` file in `po` sub-folder of the source code
+1. Add your language code (on its own line) to `LINGUAS` file in `po` sub-folder of the source code
 
    **Language Code examples:** `en` for 'English', `en_US` for 'English (United States)', `ur` for 'Urdu', `ur_PK` for 'Urdu (Pakistan)', `ar` for 'Arabic', etc.
 
    **Note:** It is recommended (but not necessary) that you keep language codes in `LINGUAS` file alphabetically sorted
 
-3. Run the following command
+1. Run the following command
 
    ```bash
-   ./po/update-pot-file.sh
+   ./po/update-files.sh
    ```
 
-   This will create a file named `gdm-settings.pot`
+1. Open Poedit
 
-4. Open Poedit
+1. Click on 'Create new...' and choose newly created `gdm-settings.pot` file
 
-5. Click on 'Create new...' and choose newly created `gdm-settings.pot` file
+1. Select your language
 
-6. Select your language
+1. In the top menu-bar, Click on 'Edit' and then on 'Preferences' in the menu that appears
 
-7. In the top menu-bar, Click on 'Edit' and then on 'Preferences' in the menu that appears
+1. Fill in your name and email address and then close the preferences window
 
-8. Fill in your name and email address and then close the preferences window
-
-9. Start translating
+1. Start translating
 
    **Note:** Text `translator-credits` is special. Don't translate it. You can put your information here in place of translated text (in your language) and it will show up in the about dialog of this application. It is recommended that you put text here with following format (including '<' and '>')
 
    `name <email>`
 
-10. Press 'Ctrl+S' or click on 'Save' button to save your translations
+1. Press 'Ctrl+S' or click on 'Save' button to save your translations
 
 Now, you have successfully created translation for a new language.
 
@@ -58,37 +56,31 @@ Now, you have successfully created translation for a new language.
 
 1. Open main folder of source code inside a terminal
 
-2. Run the following command
+1. Run the following command
 
    ```bash
-   ./po/update-pot-file.sh
+   ./po/update-files.sh
    ```
 
-   This will create a file named `gdm-settings.pot`
+1. Open Poedit
 
-3. Open Poedit
-
-4. Click on 'Browse files' and choose `.po` file for your language
+1. Click on 'Browse files' and choose `.po` file for your language
 
    For example, `ur.po` for Urdu, `ur_PK.po` for Urdu (Pakistan), `en_US.po` for English (United States), etc.
 
    **Note:** `.po` files are located in `po` sub-folder of the source code
 
-5. In the top menu-bar, Click on 'Translation' and then on 'Update from POT file...' in the menu that appears
+1. In the top menu-bar, Click on 'Edit' and then on 'Preferences' in the menu that appears
 
-6. Click on 'OK'
+1. Fill in your name and email address and then close the preferences window
 
-7. In the top menu-bar, Click on 'Edit' and then on 'Preferences' in the menu that appears
-
-8. Fill in your name and email address and then close the preferences window
-
-9. Start translating
+1. Start translating
 
    **Note:** Text `translator-credits` is special. Don't translate it. You can put your information here in place of translated text (in your language) and it will show up in the about dialog of this application. It is recommended that you put text here with following format (including '<' and '>')
 
    `name <email>`
 
-10. Press 'Ctrl+S' or click on 'Save' button to save your translations
+1. Press 'Ctrl+S' or click on 'Save' button to save your translations
    
 ### Submitting your translation
 
