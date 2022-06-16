@@ -1,6 +1,15 @@
-In this document, are the instructions for translating 'Login Manager Settings' app
+## Status
+![Translation status](https://hosted.weblate.org/widgets/gdm-settings/-/language-names/multi-auto.svg)
+## Weblate
+This app uses Weblate for translations. This is the recommended way of translating the application.
+1. Open <https://hosted.weblate.org/projects/gdm-settings/language-names> in your web browser
+1. Sign in (if you have not already)
+1. Choose your language (or add new one by clicking on "Start new translation")
+1. Translate
 
-## Prerequisites
+## Manual Translation
+
+### Prerequisites
 
 You need the following things before starting to translate
 
@@ -14,9 +23,9 @@ You need the following things before starting to translate
   git clone --depth=1 https://github.com/realmazharhussain/gdm-settings.git
   ```
 
-## How to translate?
+### How to translate?
 
-### Creating a new translation
+#### Creating a new translation
 
 1. Open main folder of source code inside a terminal
 
@@ -52,7 +61,7 @@ You need the following things before starting to translate
 
 Now, you have successfully created translation for a new language.
 
-### Updating an existing translation
+#### Updating an existing translation
 
 1. Open main folder of source code inside a terminal
 
@@ -82,7 +91,7 @@ Now, you have successfully created translation for a new language.
 
 1. Press 'Ctrl+S' or click on 'Save' button to save your translations
    
-### Submitting your translation
+#### Submitting your translation
 
 Create a pull request
 
