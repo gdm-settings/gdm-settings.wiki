@@ -1,5 +1,5 @@
 ## Status
-![Translation status](https://hosted.weblate.org/widgets/gdm-settings/-/language-names/multi-auto.svg)
+[![Translation status](https://hosted.weblate.org/widgets/gdm-settings/-/language-names/multi-auto.svg)](https://hosted.weblate.org/projects/gdm-settings/language-names)
 ## Weblate
 This app uses Weblate for translations. This is the recommended way of translating the application.
 1. Open <https://hosted.weblate.org/projects/gdm-settings/language-names> in your web browser
