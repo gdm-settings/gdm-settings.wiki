@@ -1,10 +1,5 @@
 This page provides instructions on how to install [Login Manager Settings](https://github.com/realmazharhussain/gdm-settings).
 
-## App Store
-Click [here](appstream://io.github.realmazharhussain.GdmSettings) to show this application in your graphical application store. There, you can install the app just by pressing the "Install" button.
-
-**Note:** This will work only if this app is available in your app store. 
-
 ## Flatpak
 <a href='https://flathub.org/apps/details/io.github.realmazharhussain.GdmSettings'><img width='160' alt='Download on Flathub' src='https://flathub.org/assets/badges/flathub-badge-en.png'/></a>
 
@@ -18,9 +13,7 @@ Click [here](appstream://io.github.realmazharhussain.GdmSettings) to show this a
    - [xdg-desktop-portal-kde](https://github.com/KDE/xdg-desktop-portal-kde) for KDE and other Qt/KDE based DEs
    - [xdg-desktop-portal-wlr](https://github.com/emersion/xdg-desktop-portal-wlr) for [wlroots](https://gitlab.freedesktop.org/wlroots/wlroots)-based DEs/WMs like [sway](https://github.com/swaywm/sway)
    - [xdg-desktop-portal-lxqt](https://github.com/lxqt/xdg-desktop-portal-lxqt) for LXQt
-1. If you have a graphical app store, click [here](appstream://io.github.realmazharhussain.GdmSettings) to show this application in the app store.
-
-   **Otherwise**, run the following command in the terminal to install it
+1. Run the following command in the terminal to install it
 
    ```bash
    flatpak install io.github.realmazharhusain.GdmSettings
