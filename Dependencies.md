@@ -7,7 +7,7 @@
 - [PyGObject](https://pygobject.readthedocs.io)
 - [GetText](https://www.gnu.org/software/gettext)
 
-**Packagers!** If packaging in a universal format (e.g. AppImage, snap, etc.), do not include GDM and Polkit inside the package.
+**Packagers!** If packaging in a universal format (e.g. AppImage, snap, etc.), do not include _GDM_ and _Polkit_ inside the package.
 
 ## Build-time Dependencies
 
