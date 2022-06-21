@@ -1,5 +1,6 @@
 ## Status
 [![Translation status](https://hosted.weblate.org/widgets/gdm-settings/-/language-names/svg-badge.svg)](https://hosted.weblate.org/projects/gdm-settings/language-names)
+
 [![Translation status](https://hosted.weblate.org/widgets/gdm-settings/-/language-names/multi-auto.svg)](https://hosted.weblate.org/projects/gdm-settings/language-names)
 ## Translate
 This app uses Weblate for translations.
