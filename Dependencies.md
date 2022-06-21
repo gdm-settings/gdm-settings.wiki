@@ -13,6 +13,18 @@
 
 **Note:** Blueprint Compiler will automatically be downloaded and configured (only) for this app
 
+## Host System Dependencies
+
+- [GDM](https://wiki.gnome.org/Projects/GDM) (obviously)
+- [Polkit](https://gitlab.freedesktop.org/polkit/polkit) (for privilege escalation)
+
+**Normal users!** Ignore these dependencies.
+
+**Packagers!** These dependencies should be present on the system on which the application is supposed to run. So,
+
+- If you are packaging for a distro, add these to the dependency list of the package.
+- Otherwise, ignore these.
+
 ## How to install dependencies?
 
 You need to run the following commands in terminal to install the dependencies
