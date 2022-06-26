@@ -1,6 +1,0 @@
-- Show a progress dialog during the applying process instead of the app freezing up
-- Wallpaper Adjustment (zoom, scale, centered, etc.) ([issue #59](https://github.com/realmazharhussain/gdm-settings/issues/59))
-- Configure Keyboard Layouts ([issue #58](https://github.com/realmazharhussain/gdm-settings/issues/58))
-- Ask the user to Log out and Log in again when required
-- Notify about files in `/etc/dconf/db/gdm.d` that override settings applied by the application
-- Add Blur/Brightness effects to GDM background image
