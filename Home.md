@@ -5,7 +5,7 @@
 - [Uninstall Instructions](https://github.com/realmazharhussain/gdm-settings/wiki/Uninstall)
 
 ### Look Before You Leap
-- Screenshots ([Light](https://github.com/realmazharhussain/gdm-settings/wiki/Screenshots-(Light)) / [Dark](https://github.com/realmazharhussain/gdm-settings/wiki/Screenshots-(Dark)))
+- [Screenshots](https://github.com/realmazharhussain/gdm-settings/wiki/Screenshots)
 - [Features](https://github.com/realmazharhussain/gdm-settings/wiki/Features)
 - [GitHub Issues](https://github.com/realmazharhussain/gdm-settings/issues) (List of bugs and coming features)
 
