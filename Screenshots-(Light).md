@@ -1,3 +1,8 @@
+<picture>
+  <source srcset="screenshots/screenshot-1-dark.png" media="(prefers-color-scheme: dark)">
+  <img src="screenshots/screenshot-1.png">
+</picture>
+
 ![](screenshots/screenshot-1.png)
 ![](screenshots/screenshot-2.png)
 ![](screenshots/screenshot-3.png)
