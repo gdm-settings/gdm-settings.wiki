@@ -1,5 +1,3 @@
-This page provides instructions on how to install [Login Manager Settings](https://github.com/realmazharhussain/gdm-settings).
-
 ## Flatpak
 <a href='https://flathub.org/apps/details/io.github.realmazharhussain.GdmSettings'><img width='160' alt='Download on Flathub' src='https://flathub.org/assets/badges/flathub-badge-en.png'/></a>
 
