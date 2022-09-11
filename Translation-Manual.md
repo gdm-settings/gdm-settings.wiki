@@ -12,10 +12,10 @@ This app uses Weblate for translations.
 1. Translate
 
 ### Translating Offline
-Translations happen in [l10n](https://github.com/realmazharhussain/gdm-settings/tree/l10n) branch of the git repository. So, if you would like to do translations offline i.e. with Poedit, GTranslator, etc. then 
+Translations happen in **[l10n](https://github.com/realmazharhussain/gdm-settings/tree/l10n)** branch of the git repository. So, if you would like to do translations offline i.e. with Poedit, GTranslator, etc. then 
 
-1. You should switch to `l10n` branch before starting to translate anything.
-1. Pull requests should also be opened against `l10n` branch and not `main` branch.
+1. You should switch to **`l10n`** branch before starting to translate anything.
+1. Pull requests should also be opened against **`l10n`** branch and not `main` branch.
 
 ## Get notified when translations need updates
 
