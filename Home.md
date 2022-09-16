@@ -7,7 +7,7 @@
 ### Look Before You Leap
 - [Screenshots](https://github.com/realmazharhussain/gdm-settings/wiki/Screenshots)
 - [Features](https://github.com/realmazharhussain/gdm-settings/wiki/Features)
-- [GitHub Issues](https://github.com/realmazharhussain/gdm-settings/issues) (List of bugs and coming features)
+- [GitHub Issues](https://github.com/realmazharhussain/gdm-settings/issues) (List of bugs and upcoming features)
 
 ### Get Involved
 - [Report Bugs](https://github.com/realmazharhussain/gdm-settings/issues/new?assignees=&labels=bug&template=bug_report.yml)
