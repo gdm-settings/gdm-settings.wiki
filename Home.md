@@ -1,8 +1,8 @@
 ## Welcome to the **Login Manager Settings** wiki!
 
 ### Install/Uninstall
-- [Installation Instructions](https://github.com/realmazharhussain/gdm-settings/wiki/Installation)
-- [Uninstall Instructions](https://github.com/realmazharhussain/gdm-settings/wiki/Uninstall)
+- [Install](https://github.com/realmazharhussain/gdm-settings/wiki/Install)
+- [Uninstall](https://github.com/realmazharhussain/gdm-settings/wiki/Uninstall)
 
 ### Look Before You Leap
 - [Screenshots](https://github.com/realmazharhussain/gdm-settings/wiki/Screenshots)
@@ -11,5 +11,5 @@
 
 ### Get Involved
 - [Report Bugs](https://github.com/realmazharhussain/gdm-settings/issues/new?assignees=&labels=bug&template=bug_report.yml)
-- [Translate](https://github.com/realmazharhussain/gdm-settings/wiki/Translation-Manual)
+- [Translate](https://github.com/realmazharhussain/gdm-settings/wiki/Translate)
 - [Donate](https://www.patreon.com/mazharhussain)
