@@ -14,7 +14,7 @@
 1. Run the following command in the terminal to install it
 
    ```bash
-   flatpak install io.github.realmazharhusain.GdmSettings
+   flatpak install io.github.realmazharhussain.GdmSettings
    ```
 
 **Note:** If available, it is recommended that you install distro-specific version of the app instead of this Flatpak.
