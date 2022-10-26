@@ -1,3 +1,8 @@
+## AppImage
+This app can be downloaded as an AppImage from [here](https://github.com/realmazharhussain/gdm-settings/releases/latest/download/Login_Manager_Settings.AppImage) and integrated into your system using either [appimaged](https://github.com/probonopd/go-appimage/blob/master/src/appimaged/README.md) or [AppImageLauncher](https://github.com/TheAssassin/AppImageLauncher).
+
+**Note:** AppImage may not work properly (or at all) if sandboxed.
+
 ## Flatpak
 <a href='https://flathub.org/apps/details/io.github.realmazharhussain.GdmSettings'><img width='160' alt='Download on Flathub' src='https://flathub.org/assets/badges/flathub-badge-en.png'/></a>
 
