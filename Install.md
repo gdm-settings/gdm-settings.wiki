@@ -26,7 +26,7 @@ This app can be downloaded as an AppImage from [here](https://github.com/realmaz
 
 ## ArchLinux/Manjaro
 
-This app is available in the AUR as [gdm-settings](https://aur.archlinux.org/packages/gdm-settings) and [gdm-settings-git](https://aur.archlinux.org/packages/gdm-settings-git). You can install it using your favorite AUR helper. For example,
+This app is available in the AUR as [gdm-settings](https://aur.archlinux.org/packages/gdm-settings), [gdm-settings-beta](https://aur.archlinux.org/packages/gdm-settings-beta) and [gdm-settings-git](https://aur.archlinux.org/packages/gdm-settings-git). You can install it using your favorite AUR helper. For example,
 
 ````bash
 yay -S gdm-settings
