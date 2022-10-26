@@ -22,7 +22,7 @@ This app can be downloaded as an AppImage from [here](https://github.com/realmaz
    flatpak install io.github.realmazharhussain.GdmSettings
    ```
 
-**Note:** If available, it is recommended that you install distro-specific version of the app instead of this Flatpak.
+**Note:** Some features available in the AppImage and distro-specific packages are not available in the Flatpak because of the sandbox.
 
 ## ArchLinux/Manjaro
 
