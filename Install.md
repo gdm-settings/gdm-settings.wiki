@@ -71,7 +71,6 @@ First of all, make sure all build-time and run-time [dependencies](https://githu
 1. Go to the folder where you extracted that file
 1. Open your terminal application in that folder
 1. Type `meson setup build` and press Enter
-1. Type `meson compile -C build` and press Enter
 1. Type `meson install -C build` and press Enter
 1. Type your password and press Enter
 
@@ -83,6 +82,5 @@ First, make sure git is installed on your system then run the following commands
 git clone --depth=1 https://github.com/realmazharhussain/gdm-settings
 cd gdm-settings
 meson setup build
-meson compile -C build
 meson install -C build
 ```
