@@ -48,19 +48,18 @@ pamac install gdm-settings
 
 **Note**: This Gentoo package is *unofficial* and provided by a *3rd party*.
 
-This app is available in [loatchi-overlay](https://github.com/Loatchi/loatchi-overlay).
+1. Add [loatchi-overlay](https://github.com/Loatchi/loatchi-overlay)
 
-To add the overlay run
+   ```bash
+   eselect repository add loatchi git https://github.com/Loatchi/loatchi-overlay.git
+   emaint sync -r loatchi
+   ```
 
-```bash
-eselect repository add loatchi git https://github.com/Loatchi/loatchi-overlay.git
-emaint sync -r loatchi
-```
-To install the app run
+1. Install the app
 
-```bash
-emerge gdm-settings
-```
+   ```bash
+   emerge gdm-settings
+   ```
 
 ## Manual Installation
 
