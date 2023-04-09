@@ -1,11 +1,11 @@
-## Latest Development Version
+## Development Version
 
 <picture>
   <source srcset="https://github.com/realmazharhussain/gdm-settings/raw/screenshots/dark/screenshot-1.png" media="(prefers-color-scheme: dark)">
   <img src="https://github.com/realmazharhussain/gdm-settings/raw/screenshots/light/screenshot-1.png">
 </picture>
 
-## Stable
+## Latest Stable Release (v2.1)
 
 <picture>
   <source srcset="https://github.com/realmazharhussain/gdm-settings/raw/51ef7929cfb81634032f715e7c15148da571f07c/dark/screenshot-1.png" media="(prefers-color-scheme: dark)">
