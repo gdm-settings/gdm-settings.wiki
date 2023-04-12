@@ -1,5 +1,5 @@
 ## AppImage
-This app can be downloaded as an AppImage from [here](https://github.com/realmazharhussain/gdm-settings/releases/latest/download/Login_Manager_Settings.AppImage) and integrated into your system using either [appimaged](https://github.com/probonopd/go-appimage/blob/master/src/appimaged/README.md) or [AppImageLauncher](https://github.com/TheAssassin/AppImageLauncher).
+This app can be downloaded as an AppImage from [here](https://github.com/gdm-settings/gdm-settings/releases/latest/download/Login_Manager_Settings.AppImage) and integrated into your system using either [appimaged](https://github.com/probonopd/go-appimage/blob/master/src/appimaged/README.md) or [AppImageLauncher](https://github.com/TheAssassin/AppImageLauncher).
 
 **Note:** AppImage may not work properly (or at all) if sandboxed.
 
@@ -63,11 +63,11 @@ pamac install gdm-settings
 
 ## Manual Installation
 
-First of all, make sure all build-time and run-time [dependencies](https://github.com/realmazharhussain/gdm-settings/wiki/Dependencies) are installed
+First of all, make sure all build-time and run-time [dependencies](https://github.com/gdm-settings/gdm-settings/wiki/Dependencies) are installed
 
 ### Method 1
 
-1. Download and extract this [zip file](https://github.com/realmazharhussain/gdm-settings/archive/refs/heads/main.zip) (or this [tar.gz file](https://github.com/realmazharhussain/gdm-settings/archive/refs/heads/main.tar.gz))
+1. Download and extract this [zip file](https://github.com/gdm-settings/gdm-settings/archive/refs/heads/main.zip) (or this [tar.gz file](https://github.com/gdm-settings/gdm-settings/archive/refs/heads/main.tar.gz))
 1. Go to the folder where you extracted that file
 1. Open your terminal application in that folder
 1. Type `meson setup build` and press Enter
@@ -79,7 +79,7 @@ First of all, make sure all build-time and run-time [dependencies](https://githu
 First, make sure git is installed on your system then run the following commands in the terminal
 
 ```bash
-git clone --depth=1 https://github.com/realmazharhussain/gdm-settings
+git clone --depth=1 https://github.com/gdm-settings/gdm-settings
 cd gdm-settings
 meson setup build
 meson install -C build
