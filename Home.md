@@ -11,4 +11,4 @@
 ### Get Involved
 - [Report Bugs](https://github.com/gdm-settings/gdm-settings/issues/new?assignees=&labels=bug&template=bug_report.yml)
 - [Translate](https://github.com/gdm-settings/gdm-settings/wiki/Translate)
-- [Donate](https://www.patreon.com/mazharhussain)
+- [Donate](https://realmazharhussain.github.io/donate)
