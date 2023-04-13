@@ -1,7 +1,8 @@
 ## Development Version
 
 <picture>
-  <source srcset="https://github.com/gdm-settings/screenshots/raw/main/dark/appearance.png" media="(prefers-color-scheme: dark)">
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://github.com/gdm-settings/screenshots/raw/main/dark/appearance.png">
   <img src="https://github.com/gdm-settings/screenshots/raw/main/light/appearance.png">
 </picture>
 
