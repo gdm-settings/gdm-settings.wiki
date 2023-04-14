@@ -6,7 +6,7 @@
   <img src="https://github.com/gdm-settings/screenshots/raw/main/light/appearance.png">
 </picture>
 
-## Latest Stable Release (v3.0)
+## Latest Stable Release (v3)
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
