@@ -2,8 +2,8 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
-    srcset="https://github.com/gdm-settings/screenshots/raw/main/dark/appearance.png">
-  <img src="https://github.com/gdm-settings/screenshots/raw/main/light/appearance.png">
+    srcset="https://github.com/gdm-settings/screenshots/raw/main/dark/default.png">
+  <img src="https://github.com/gdm-settings/screenshots/raw/main/light/default.png">
 </picture>
 
 ## Latest Stable Release (v3)
