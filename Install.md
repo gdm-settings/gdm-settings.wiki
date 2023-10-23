@@ -1,5 +1,5 @@
 ## AppImage
-This app can be downloaded as an AppImage from [here](https://github.com/gdm-settings/gdm-settings/releases/latest/download/Login_Manager_Settings.AppImage) and integrated into your system using either [appimaged](https://github.com/probonopd/go-appimage/blob/master/src/appimaged/README.md) or [AppImageLauncher](https://github.com/TheAssassin/AppImageLauncher).
+This app can be downloaded as an AppImage from [here](https://github.com/gdm-settings/gdm-settings/releases/latest/download/GDM_Settings.AppImage) and integrated into your system using either [appimaged](https://github.com/probonopd/go-appimage/blob/master/src/appimaged/README.md) or [AppImageLauncher](https://github.com/TheAssassin/AppImageLauncher).
 
 **Note:** AppImage may not work properly (or at all) if sandboxed.
 
