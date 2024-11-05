@@ -34,7 +34,7 @@ sudo apt install meson gobject-introspection                                    
 
 ```bash
 sudo pacman -S --needed gdm polkit libadwaita glib2-devel python-gobject gettext #Runtime Dependencies
-sudo pacman -S --needed meson gobject-introspection                        #Build Dependencies
+sudo pacman -S --needed meson gobject-introspection                              #Build Dependencies
 ```
 
 ### On Fedora
