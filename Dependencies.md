@@ -33,7 +33,7 @@ sudo apt install meson gobject-introspection                                    
 ### On Arch/Manjaro
 
 ```bash
-sudo pacman -S --needed gdm polkit libadwaita glib2 python-gobject gettext #Runtime Dependencies
+sudo pacman -S --needed gdm polkit libadwaita glib2-devel python-gobject gettext #Runtime Dependencies
 sudo pacman -S --needed meson gobject-introspection                        #Build Dependencies
 ```
 
