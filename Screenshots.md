@@ -1,4 +1,3 @@
-<!--
 ## Development Version
 
 <picture>
@@ -8,7 +7,6 @@
 </picture>
 
 ## Latest Stable Release (v4)
--->
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
