@@ -23,7 +23,15 @@ You need to run the following commands in terminal to install the dependencies
 
 ### On Debian/Ubuntu
 
-**Note:** LibAdwaita (libadwaita-1-dev) will only be available in Debian 12 and Ubuntu 22.04 or later
+> [!WARNING]
+> Most of the time, GDM Settings depends on the latest GNOME platform and dependencies. So, you'll most probably
+> need to be using Debian testing, or the latest non-LTS Ubuntu version to be able to build GDM Settings from source.
+
+> [!TIP]
+> You can use tools like [distrobox](https://distrobox.it) and [apx](https://dev-apx.vanillaos.org) to acquire a build
+> environment with the latest dependencies.
+> But note that running GDM Settings inside distrobox **won't work**. Once, you have built GDM Settings inside distrobox,
+> you'll have to package it (e.g. into an AppImage), and run it on the host.
 
 ```bash
 sudo apt install gdm3 policykit-1 libadwaita-1-dev libglib2.0-dev python-gi-dev gettext #Runtime Dependencies
