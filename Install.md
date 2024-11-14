@@ -46,7 +46,8 @@ pamac install gdm-settings
 
 ## Gentoo Linux
 
-**Note**: This Gentoo package is *unofficial* and provided by a *3rd party*.
+> [!WARNING]
+> This Gentoo package is *unofficial* and provided by a *3rd party*.
 
 1. Add [loatchi-overlay](https://github.com/Loatchi/loatchi-overlay)
 
