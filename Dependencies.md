@@ -21,6 +21,20 @@
 
 You need to run the following commands in terminal to install the dependencies
 
+### On Arch/Manjaro
+
+```bash
+sudo pacman -S --needed gdm polkit libadwaita glib2-devel python-gobject gettext #Runtime Dependencies
+sudo pacman -S --needed meson gobject-introspection                              #Build Dependencies
+```
+
+### On Fedora
+
+```bash
+sudo dnf install gdm polkit libadwaita-devel glib2-devel pygobject3-devel gettext #Runtime Dependencies
+sudo dnf install meson gobject-introspection                                      #Build Dependencies
+```
+
 ### On Debian/Ubuntu
 
 > [!WARNING]
@@ -36,18 +50,4 @@ You need to run the following commands in terminal to install the dependencies
 ```bash
 sudo apt install gdm3 policykit-1 libadwaita-1-dev libglib2.0-dev python-gi-dev gettext #Runtime Dependencies
 sudo apt install meson gobject-introspection                                            #Build Dependencies
-```
-
-### On Arch/Manjaro
-
-```bash
-sudo pacman -S --needed gdm polkit libadwaita glib2-devel python-gobject gettext #Runtime Dependencies
-sudo pacman -S --needed meson gobject-introspection                              #Build Dependencies
-```
-
-### On Fedora
-
-```bash
-sudo dnf install gdm polkit libadwaita-devel glib2-devel pygobject3-devel gettext #Runtime Dependencies
-sudo dnf install meson gobject-introspection                                      #Build Dependencies
 ```
